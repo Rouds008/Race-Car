@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Car Race</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="hud"><span id="lv">Level 1</span><div id="bar"><div id="fill"></div></div><span>🏁</span></div>
+<div id="scores"><span>Score: <b id="sc">0</b></span><span>Best: <b id="best">0</b></span></div>
+<div id="wrap">
+<canvas id="c" width="360" height="540"></canvas>
+<div id="ov"><div id="box"><h1 id="t">Car Race 🚗</h1><p id="m">Use the arrow keys ⬅️ ➡️ to steer and dodge the cars. Reach the finish line!</p><div id="pick"></div><button id="go">Let's play</button></div></div>
+</div>
+<div id="pad"><button id="L" aria-label="Left">⬅️</button><button id="R" aria-label="Right">➡️</button></div>
+<script src="script.js"></script>
+</body>
+</html>

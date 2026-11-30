@@ -1,0 +1,26 @@
+:root{--sky:#7fd4ff;--grass:#5cc15a;--road:#3b3f4a;--ink:#23262f;--sun:#ffd23f;--red:#ff4d5e;--card:#fff;--text:#23262f;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--sky:#1d2b53;--grass:#2f7d3a;--road:#2a2d36;--card:#2b2f3a;--text:#f3f3f3}}
+:root[data-theme="dark"]{--sky:#1d2b53;--grass:#2f7d3a;--road:#2a2d36;--card:#2b2f3a;--text:#f3f3f3}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;margin:0}
+body{background:var(--sky);font-family:'Fredoka',system-ui,sans-serif;color:var(--text);display:flex;flex-direction:column;align-items:center;justify-content:center;touch-action:manipulation;user-select:none}
+#hud{width:min(92vw,380px);display:flex;justify-content:space-between;align-items:center;font-size:22px;margin-bottom:8px;color:var(--text)}
+#scores{width:min(92vw,380px);display:flex;justify-content:space-between;font-size:22px;margin-bottom:8px;color:var(--text)}
+#scores b{font-weight:600}
+#bar{flex:1;height:14px;margin:0 12px;background:#fff9;border-radius:9px;overflow:hidden;border:2px solid var(--ink)}
+#fill{height:100%;width:0;background:var(--sun)}
+#wrap{position:relative;width:min(92vw,380px)}
+canvas{width:100%;display:block;border-radius:18px;border:4px solid var(--ink);background:var(--road)}
+#ov{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:18px}
+#box{background:var(--card);border:4px solid var(--ink);border-radius:22px;padding:22px 20px;text-align:center;max-width:300px}
+#box h1{margin:0 0 8px;font-size:34px;font-weight:400}
+#box p{margin:0 0 16px;font-size:20px;line-height:1.5}
+button{font-family:inherit;font-size:24px;border:3px solid var(--ink);border-radius:16px;background:var(--sun);color:#23262f;padding:8px 26px;cursor:pointer}
+button:active{transform:translateY(2px)}
+button:focus-visible{outline:4px solid var(--red);outline-offset:2px}
+#pad{display:flex;gap:14px;width:min(92vw,380px);margin-top:10px}
+#pad button{flex:1;font-size:40px;padding:6px 0;background:#fff;color:#23262f}
+#pick{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:0 0 16px}
+#pick .sw{width:38px;height:38px;padding:0;border-radius:50%;border:3px solid var(--ink)}
+#pick .sw.on{outline:4px solid var(--red);outline-offset:2px;transform:scale(1.1)}
